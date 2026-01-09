@@ -39,5 +39,5 @@ function sendEmail(){
         subject : document.querySelector("#subject-cus").value,
         message : document.querySelector("#message-cus").value,
     }
-    // emailjs.send("service_5ri256f", "template_ftc75f3", para).then(alert("Email sent!!"));
+    emailjs.send("service_fwlyi3l", "template_t0cagm9", para).then(alert("Email sent!!"));
 }
