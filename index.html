@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+    <title>My Portfolio-Aditya</title>
+
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+        </script>
+        <script type="text/javascript">
+        (function(){
+            emailjs.init({
+                // publicKey: "OdrormX2u9fIoUt9B",
+            });
+        })();
+</script>
+</head>
+
+<body>
+
+    <!-- Navigation bar code -->
+
+    <header class="header">
+        <a href="#" class="logo">Aditya <span class="middleName">Kr </span><span class="color">Sharma</span></a>
+        <i class="fa-solid fa-bars" id="menu"></i>
+        <nav class="navbar">
+            <a href="#Home" class="active">Home</a>
+            <a href="#About">About</a>
+            <a href="#Education">Education</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero or home section code -->
+
+    <section class="home" id="Home">
+        <div class="home-content">
+            <h3>Hi, Myself</h3>
+            <h1>Aditya kr sharma</h1>
+            <h1>i'm a <span id="element"></span></h1>
+            <p>Hi, I’m Aditya kr sharma, a Bachelor of Computer Applications (BCA) student at Sibsagar Commerce College,
+                Assam. I'm deeply passionate about technology, programming, and exploring how computers can solve
+                real-world problems. With a strong foundation in c language, and a growing interest in Java, web
+                development, and data structures, I’m steadily building my skills to become a full-stack developer.</p>
+            <div class="social-media">
+                <a href="https://www.facebook.com/swaminath.sharma.961"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/aditya_sharma_1136/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/aditya-kr-sharma-535133398/"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://x.com/AdityaKrsh57523"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <a href="My image/My Picture.jpeg" download="" class="btn">Download Resume</a>
+        </div>
+        <div class="my-img">
+            <img src="My image/My Picture.jpeg" alt="my photo">
+        </div>
+
+    </section>
+
+    <!-- About section code -->
+
+    <section class="about" id="About">
+        <div class="about-img">
+            <img src="My image/My Picture.jpeg">
+        </div>
+        <div class="about-content">
+            <h2 class="heading">About <span class="color">Me</span></h2>
+            <h3><span class="color">Frontend</span> Developer</h3>
+            <p>Hi, I’m Aditya kr sharma, a Bachelor of Computer Applications (BCA) student at Sibsagar Commerce College,
+                Assam. I'm deeply passionate about technology, programming, and exploring how computers can solve
+                real-world problems. With a strong foundation in C language, and a growing interest in Java, web
+                development, and data structures, I’m steadily building my skills to become a full-stack developer.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+
+
+    </section>
+
+    <!-- Education section code -->
+
+    <section class="education" id="Education">
+        <h2 class="heading">My <span class="color">Education</span></h2>
+        <div class="education-container">
+            <div class="education-box">
+                <h3>Matriculation</h3>
+                <p>I had passed my Matriculation from Tinsukia Academy House in 2022 with aggregate of 402 marks which is 67% (First Division with 1 subject letter(in General Science)) .. My subjects are Hindi, English, General Mathematics, Social Science, General Sciecnce, Geography(E).</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+            <div class="education-box">
+                <h3>Higher Secondary</h3>
+                <p>I had passed my Higher Secondary from Tinsukia College in 2024 with aggregate of 253 marks(5 subjects) which is 50.6% (Second Division) .. My subjects Physics, Chemistry, Mathematics, English, Alternative English.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+            <div class="education-box">
+                <h3>Bachelor's</h3>
+                <p>Now i'm Persuing my B.C.A (Bachelor in Computer Application) 2nd year from Sibsagar Commerce College. Where i'm leaning new technologies in the industry like AI/ML, Web Development, Android Development etc..</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact section code -->
+
+    <section class="contact" id="Contact">
+        <h2 class="heading">Contact <span class="color">Me</span></h2>
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Enter your name" id ="name-cus">
+                <input type="text" placeholder="Email Address" id="email-cus">
+
+            </div>
+
+            <div class="input-box">
+                <input type="number" placeholder="Enter your ph. no">
+                <input type="text" placeholder="Email subject" id="subject-cus">
+            </div>
+
+            <textarea cols="30" rows="10" placeholder="Your Message" id="message-cus"></textarea>
+            <input type="submit" value="Send Message" class="btn" onclick ="sendEmail()">
+        </form>
+
+    </section>
+
+    <!-- footer Section code -->
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Copyright &copy; 2025 by @AditysKrSharma | All Rights Reserved</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#Home"><i class="fa-solid fa-angles-up"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer', 'Software Engineer', 'Android Developer', 'Python Developer', 'Java Developer', ' CS Student'],
+            typeSpeed: 70,
+            loop: true,
+            backSpeed: 70,
+            backDelay: 500,
+        });
+    </script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
